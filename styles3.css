@@ -1,0 +1,39 @@
+:root {
+  color-scheme: dark;
+  background: #050608;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  background: #050608;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+}
+
+.scroll-scenes {
+  position: relative;
+  z-index: 1;
+}
+
+.scroll-scene {
+  min-height: 96vh;
+}
